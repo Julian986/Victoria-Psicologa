@@ -225,7 +225,7 @@ function App() {
                 </a>
                 <div className="text-sm text-slate-600">
                   Teléfono: <a className="text-primary-700" href="tel:+5492995335603">+54 9 299 533-5603</a><br/>
-                  Email: <a className="text-primary-700" href="mailto:contacto@victorianazra.com">contacto@victorianazra.com</a>
+                  Email: <a className="text-primary-700" href="victorianazcontact@gmail.com ">victorianazcontact@gmail.com </a>
                 </div>
               </form>
             </div>
@@ -255,7 +255,7 @@ function App() {
             <div className="font-medium text-slate-900">Contacto</div>
             <ul className="mt-2 text-sm text-slate-600 space-y-1">
               <li>Tel: <a className="text-primary-700" href="tel:+5492995335603">+54 9 299 533-5603</a></li>
-              <li>Email: <a className="text-primary-700" href="mailto:contacto@victorianazra.com">contacto@victorianazra.com</a></li>
+              <li>Email: <a className="text-primary-700" href="victorianazcontact@gmail.com ">victorianazcontact@gmail.com </a></li>
             </ul>
           </div>
           <div>
