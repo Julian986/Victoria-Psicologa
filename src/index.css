@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell,
+    Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+
+  --color-primary-50: #eef6ff;
+  --color-primary-100: #d8ecff;
+  --color-primary-200: #b9dcff;
+  --color-primary-300: #8cc6ff;
+  --color-primary-400: #58a7ff;
+  --color-primary-500: #2a86ff; /* azul suave */
+  --color-primary-600: #1f68db;
+  --color-primary-700: #1c54b3;
+  --color-primary-800: #1b488f;
+  --color-primary-900: #1a3e75;
+
+  --color-accent-50: #effaf7;
+  --color-accent-100: #d7f2ea;
+  --color-accent-200: #afe5d6; /* verde agua suave */
+  --color-accent-300: #7fd2bd;
+  --color-accent-400: #4ebaa1;
+  --color-accent-500: #2a9d8f;
+}
+
+:root {
+  --container-max: 1140px;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.container-page {
+  max-width: var(--container-max);
+}
+
+/* Animaciones suaves */
+.fade-in {
+  animation: fade-in 0.7s ease-out both;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
