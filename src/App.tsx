@@ -13,28 +13,28 @@ type Testimonio = {
 
 const testimonios: Testimonio[] = [
   {
-    nombre: 'Juan P.',
-    texto: 'Me sentí escuchado y contenido desde la primera sesión. Noté avances reales.',
+    nombre: 'Martina',
+    texto: 'Puedo confirmar que es una excelente profesional y aborda las sesiones de una manera integral y te permite sentirte muy cómodo, la recomiendo mucho!',
     rating: 5,
-    fecha: 'Jun 2024',
+    fecha: 'Jun 2026',
     fuente: 'Google',
-    avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1753711316/photo-1500648767791-00dcc994a43e_alwlur.webp',
+    avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1770839131/unnamed_63_anneeq.webp',
   },
   {
-    nombre: 'Ana G.',
-    texto: 'Un espacio profesional y cálido que me ayudó a ordenar mis emociones.',
+    nombre: 'Nando Sosa',
+    texto: 'Súper recomendable! Pude ver las cosas desde otra perspectiva. Me animo a generar cambios que venia postergando!',
     rating: 5,
     fecha: 'Abr 2024',
     fuente: 'Google',
-    avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1753711317/photo-1544005313-94ddf0286df2_qicg9u.webp',
+    avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1770839130/unnamed_64_qmuk5s.webp',
   },
   {
-    nombre: 'Marcos L.',
-    texto: 'Herramientas prácticas para el día a día. Lo súper recomiendo.',
+    nombre: 'Selene Rojas',
+    texto: 'Es una profesional muy humana. Me sentí en confianza desde el primer día, algo que nunca me había pasado en terapia. Gracias por acompañarme con tanta paciencia.',
     rating: 5,
     fecha: 'Ene 2024',
     fuente: 'Google',
-    avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1755631766/photo-1502685104226-ee32379fefbe_dc6oxf.webp',
+    avatar: 'https://res.cloudinary.com/dzoupwn0e/image/upload/v1770839131/unnamed_65_hjtwl8.webp',
   },
 ]
 import { AcademicCapIcon, HeartIcon, BriefcaseIcon, CloudIcon } from '@heroicons/react/24/outline'
@@ -246,7 +246,7 @@ function App() {
 
       {/* Footer */}
       <footer className="bg-white border-t border-slate-200">
-        <div className="container-page mx-auto px-4 py-10 grid md:grid-cols-3 gap-8">
+        <div className="container-page mx-auto px-4 py-10 grid md:grid-cols-2 gap-8">
           <div>
             <div className="text-lg font-semibold text-slate-900">Lic. Victoria Nazra</div>
             <p className="mt-2 text-sm text-slate-600">Psicóloga clínica – Buenos Aires, Argentina</p>
@@ -257,13 +257,6 @@ function App() {
               <li>Tel: <a className="text-primary-700" href="tel:+5492995335603">+54 9 299 533-5603</a></li>
               <li>Email: <a className="text-primary-700" href="victorianazcontact@gmail.com ">victorianazcontact@gmail.com </a></li>
             </ul>
-          </div>
-          <div>
-            <div className="font-medium text-slate-900">Redes</div>
-            <div className="mt-2 flex gap-3 text-sm">
-              <a className="text-primary-700 hover:text-primary-900" href="#" aria-label="Instagram">Instagram</a>
-              <a className="text-primary-700 hover:text-primary-900" href="#" aria-label="LinkedIn">LinkedIn</a>
-            </div>
           </div>
         </div>
         <div className="border-t border-slate-200 py-4 text-center text-xs text-slate-500">
