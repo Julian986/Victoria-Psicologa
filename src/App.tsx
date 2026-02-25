@@ -1,4 +1,5 @@
 import './index.css'
+import { Analytics } from '@vercel/analytics/react'
 import { StarIcon } from '@heroicons/react/24/solid'
 import Header from './components/Header'
 
@@ -259,10 +260,17 @@ function App() {
             </ul>
           </div>
         </div>
-        <div className="border-t border-slate-200 py-4 text-center text-xs text-slate-500">
-          © {new Date().getFullYear()} Lic. Victoria Nazra. Todos los derechos reservados.
+        <div className="border-t border-slate-200 py-4 text-center text-xs text-slate-500 space-y-1">
+          <div>© {new Date().getFullYear()} Lic. Victoria Nazra. Todos los derechos reservados.</div>
+          <div>
+            Creado por{' '}
+            <a href="https://glomun.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-slate-700">
+              glomun.com
+            </a>
+          </div>
         </div>
       </footer>
+      <Analytics />
     </div>
   )
 }
